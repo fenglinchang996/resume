@@ -10,12 +10,12 @@ import Menubar from '@/components/Menubar/index.vue';
 import Toolbar from '@/components/Toolbar/index.vue';
 import HomeView from './HomeView.vue';
 
+vi.mock('@/composables/useInitializeThemeAppearance', () => ({
+  useInitializeThemeAppearance: vi.fn(),
+}));
+
 describe('HomeView component', () => {
   let wrapper: VueWrapper;
-
-  vi.mock('@/composables/useInitializeThemeAppearance', () => ({
-    useInitializeThemeAppearance: vi.fn(),
-  }));
 
   test('renders the component', () => {
     wrapper = mount(HomeView, {
