@@ -30,15 +30,15 @@ useInitializeThemeAppearance();
       <Education />
     </div>
     <!-- desktop -->
-    <div class="hidden lg:grid print:grid grid-cols-3 gap-8">
-      <div class="space-y-6 grid-col-start-1 grid-col-end-2">
+    <div class="hidden lg:grid print:grid grid-cols-7 gap-8">
+      <div class="space-y-6 grid-col-start-1 grid-col-end-4">
         <Skills />
         <Education />
+        <Project />
       </div>
-      <div class="space-y-6 grid-col-start-2 grid-col-end-4">
+      <div class="space-y-6 grid-col-start-4 grid-col-end-8">
         <Experience />
         <OtherExperience />
-        <Project />
       </div>
     </div>
   </main>

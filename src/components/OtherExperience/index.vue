@@ -14,7 +14,7 @@ const otherExperience = computed(() => content.value.otherExperience);
 <template>
   <CategoryBlock>
     <CategoryTitle title="Other Experience" />
-    <div class="space-y-6">
+    <div class="space-y-3">
       <ExperienceSection
         v-for="{
           title,
