@@ -29,7 +29,7 @@ export const resumeContentEN: ResumeContent = {
     },
     {
       title: 'Tools',
-      skillList: ['PyTorch', 'AI Agent', 'Azure Application Insights'],
+      skillList: ['PyTorch', 'AI Coding Agent', 'Azure Application Insights'],
     },
   ],
   workExperience: [
@@ -162,8 +162,8 @@ export const resumeContentEN: ResumeContent = {
         'Text emotion classification system for snippets, articles, and dialogues, using EmbeddingGemma and MLP / Transformer architectures for training and inference.',
       startDate: new Date(2026, 9),
       endDate: new Date(2026, 11),
-      projectUrl: 'https://emotion-sense.feng-lin.info',
-      repoUrl: 'https://github.com/fenglinchang996/EmotionSense',
+      projectUrl: 'emotion-sense.feng-lin.info',
+      repoUrl: 'github.com/fenglinchang996/EmotionSense',
     },
   ],
   education: [
@@ -194,7 +194,7 @@ export const resumeContentZHT: ResumeContent = {
       github: 'github.com/fenglinchang996',
     },
     summary:
-      '擁有 5 年開發經驗的軟體工程師，使用 React、Vue 與 TypeScript 等前端技術進行網頁應用程式開發。熟悉模組化前端開發，整合外部服務以及解決複雜的工程問題。',
+      '擁有 5 年以上開發經驗的軟體工程師，使用 React、Vue 與 TypeScript 等前端技術進行網頁應用程式開發。熟悉模組化前端開發，整合外部服務以及解決複雜的工程問題。',
   },
   skills: [
     {
@@ -213,7 +213,7 @@ export const resumeContentZHT: ResumeContent = {
     },
     {
       title: '工具',
-      skillList: ['PyTorch', 'AI Agent', 'Azure Application Insights'],
+      skillList: ['PyTorch', 'AI Coding Agent', 'Azure Application Insights'],
     },
   ],
   workExperience: [
@@ -224,7 +224,7 @@ export const resumeContentZHT: ResumeContent = {
       endDate: new Date(2026, 7),
       description: [
         {
-          title: '微前端架構（Micro-Frontends）與快速功能發佈',
+          title: '微前端架構（Micro-Frontends）與快速功能發布',
           items: [
             {
               title:
@@ -341,8 +341,8 @@ export const resumeContentZHT: ResumeContent = {
         '涵蓋短句、文章與對話的文本情緒分類系統，使用 EmbeddingGemma 與 MLP / Transformer 架構進行訓練與推論。',
       startDate: new Date(2026, 9),
       endDate: new Date(2026, 11),
-      projectUrl: 'https://emotion-sense.feng-lin.info',
-      repoUrl: 'https://github.com/fenglinchang996/EmotionSense',
+      projectUrl: 'emotion-sense.feng-lin.info',
+      repoUrl: 'github.com/fenglinchang996/EmotionSense',
     },
   ],
   education: [

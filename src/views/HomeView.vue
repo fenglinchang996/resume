@@ -33,8 +33,8 @@ useInitializeThemeAppearance();
     <div class="hidden lg:grid print:grid grid-cols-7 gap-8">
       <div class="space-y-6 grid-col-start-1 grid-col-end-4">
         <Skills />
-        <Education />
         <Project />
+        <Education />
       </div>
       <div class="space-y-6 grid-col-start-4 grid-col-end-8">
         <Experience />

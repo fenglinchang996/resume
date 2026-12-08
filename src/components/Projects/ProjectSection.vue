@@ -37,14 +37,14 @@ const endDateString = computed(() =>
     <h3 class="flex items-center">
       <span class="text-lg font-bold">{{ title }}</span>
     </h3>
-    <div class="font-bold">{{ briefDescription }}</div>
+    <div>{{ briefDescription }}</div>
     <div class="space-y-1 my-2">
       <div v-if="projectUrl" class="space-x-2">
         <span class="inline-block w-4 text-blue-400">
           <i class="fa-solid fa-link"></i>
         </span>
         <a
-          class="text-gray-600 dark:text-gray-400 underline"
+          class="text-gray-600 dark:text-gray-400 underline break-all"
           :href="decorateUrl(projectUrl)"
         >
           {{ projectUrl }}
@@ -55,7 +55,7 @@ const endDateString = computed(() =>
           <i class="fa-brands fa-github"></i>
         </span>
         <a
-          class="text-gray-600 dark:text-gray-400 underline"
+          class="text-gray-600 dark:text-gray-400 underline break-all"
           :href="decorateUrl(repoUrl)"
         >
           {{ repoUrl }}
