@@ -29,7 +29,7 @@ export const resumeContentEN: ResumeContent = {
     },
     {
       title: 'Tools',
-      skillList: ['Azure Application Insights'],
+      skillList: ['PyTorch', 'AI Agent', 'Azure Application Insights'],
     },
   ],
   workExperience: [
@@ -116,6 +116,21 @@ export const resumeContentEN: ResumeContent = {
   ],
   otherExperience: [
     {
+      title: 'Trainee (Deep Learning)',
+      company: {
+        name: 'WeHelp',
+        url: 'https://wehelp.tw/academy/ai-engineer',
+      },
+      startDate: new Date(2026, 5),
+      endDate: new Date(2026, 10),
+      description: [
+        {
+          title:
+            'Completed a 20-week deep learning program covering MLP implementation, NLP pipelines, and building CNN, GAN, and Transformer models with PyTorch.',
+        },
+      ],
+    },
+    {
       title: 'Teaching Assistant',
       company: { name: 'WeHelp', url: 'https://wehelp.tw/academy' },
       startDate: new Date(2021, 11),
@@ -135,12 +150,22 @@ export const resumeContentEN: ResumeContent = {
       description: [
         {
           title:
-            'Completed a 16-week intensive frontend software engineering program with hands-on web development projects.',
+            'Completed a 16-week frontend software engineering program with hands-on web development projects.',
         },
       ],
     },
   ],
-  projects: [],
+  projects: [
+    {
+      title: 'EmotionSense',
+      briefDescription:
+        'Text emotion classification system for snippets, articles, and dialogues, using EmbeddingGemma and MLP / Transformer architectures for training and inference.',
+      startDate: new Date(2026, 9),
+      endDate: new Date(2026, 11),
+      projectUrl: 'https://emotion-sense.feng-lin.info',
+      repoUrl: 'https://github.com/fenglinchang996/EmotionSense',
+    },
+  ],
   education: [
     {
       school: 'National Taiwan University',
@@ -188,7 +213,7 @@ export const resumeContentZHT: ResumeContent = {
     },
     {
       title: '工具',
-      skillList: ['Azure Application Insights'],
+      skillList: ['PyTorch', 'AI Agent', 'Azure Application Insights'],
     },
   ],
   workExperience: [
@@ -273,6 +298,21 @@ export const resumeContentZHT: ResumeContent = {
   ],
   otherExperience: [
     {
+      title: '學員（深度學習）',
+      company: {
+        name: 'WeHelp',
+        url: 'https://wehelp.tw/academy/ai-engineer',
+      },
+      startDate: new Date(2026, 5),
+      endDate: new Date(2026, 10),
+      description: [
+        {
+          title:
+            '完成為期 20 週的深度學習培訓，涵蓋 MLP 實作、NLP 流程，以及 PyTorch 實作 CNN、GAN 與 Transformer。',
+        },
+      ],
+    },
+    {
       title: '助教',
       company: { name: 'WeHelp', url: 'https://wehelp.tw/academy' },
       startDate: new Date(2021, 11),
@@ -289,12 +329,22 @@ export const resumeContentZHT: ResumeContent = {
       description: [
         {
           title:
-            '完成為期 16 週的高強度前端軟體培訓計畫，透過專案實作累積開發經驗，成功轉職為軟體工程師。',
+            '完成為期 16 週的前端軟體培訓計畫，透過專案實作累積開發經驗，成功轉職為軟體工程師。',
         },
       ],
     },
   ],
-  projects: [],
+  projects: [
+    {
+      title: 'EmotionSense',
+      briefDescription:
+        '涵蓋短句、文章與對話的文本情緒分類系統，使用 EmbeddingGemma 與 MLP / Transformer 架構進行訓練與推論。',
+      startDate: new Date(2026, 9),
+      endDate: new Date(2026, 11),
+      projectUrl: 'https://emotion-sense.feng-lin.info',
+      repoUrl: 'https://github.com/fenglinchang996/EmotionSense',
+    },
+  ],
   education: [
     {
       school: '國立台灣大學',
