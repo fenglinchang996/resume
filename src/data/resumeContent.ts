@@ -28,8 +28,12 @@ export const resumeContentEN: ResumeContent = {
       ],
     },
     {
+      title: 'AI',
+      skillList: ['NLP / Transformer', 'PyTorch', 'AI Coding Agent'],
+    },
+    {
       title: 'Tools',
-      skillList: ['PyTorch', 'AI Coding Agent', 'Azure Application Insights'],
+      skillList: ['Docker', 'GCP Cloud Run', 'Azure Application Insights'],
     },
   ],
   workExperience: [
@@ -212,8 +216,12 @@ export const resumeContentZHT: ResumeContent = {
       ],
     },
     {
+      title: 'AI',
+      skillList: ['NLP / Transformer', 'PyTorch', 'AI Coding Agent'],
+    },
+    {
       title: '工具',
-      skillList: ['PyTorch', 'AI Coding Agent', 'Azure Application Insights'],
+      skillList: ['Docker', 'GCP Cloud Run', 'Azure Application Insights'],
     },
   ],
   workExperience: [
