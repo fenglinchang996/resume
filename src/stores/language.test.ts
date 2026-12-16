@@ -8,9 +8,9 @@ describe('Language Store', () => {
   const setUserLanguageSpy = vi
     .spyOn(LanguageUtils, 'setUserLanguage')
     .mockImplementation(() => undefined);
-  const getUserLanguageSpy = vi
-    .spyOn(LanguageUtils, 'getUserLanguage')
-    .mockImplementation(() => null);
+  const resolveInitialLanguageSpy = vi
+    .spyOn(LanguageUtils, 'resolveInitialLanguage')
+    .mockImplementation(() => DEFAULT_LANGUAGE);
 
   beforeEach(() => {
     setActivePinia(createPinia());
@@ -20,11 +20,18 @@ describe('Language Store', () => {
     vi.clearAllMocks();
   });
 
-  test('default language', () => {
+  test('initial language from resolver', () => {
     const store = useLanguageStore();
 
-    expect(getUserLanguageSpy).toHaveBeenCalledOnce();
+    expect(resolveInitialLanguageSpy).toHaveBeenCalledOnce();
     expect(store.language).toEqual(LANGUAGE_OPTIONS[DEFAULT_LANGUAGE]);
+  });
+
+  test('initial language ZHT when resolver returns ZHT', () => {
+    resolveInitialLanguageSpy.mockReturnValueOnce(Lang.ZHT);
+    const store = useLanguageStore();
+
+    expect(store.language).toEqual(LANGUAGE_OPTIONS.ZHT);
   });
 
   test('switch language', () => {
@@ -32,7 +39,7 @@ describe('Language Store', () => {
 
     store.switchLanguage(Lang.ZHT);
 
-    expect(setUserLanguageSpy).toHaveBeenCalledOnce();
+    expect(setUserLanguageSpy).toHaveBeenCalledWith(Lang.ZHT);
     expect(store.language).toEqual(LANGUAGE_OPTIONS.ZHT);
   });
 });

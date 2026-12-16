@@ -1,5 +1,7 @@
 import { test, expect } from '@playwright/test';
 
+test.use({ locale: 'en-US' });
+
 test.beforeEach(async ({ page }) => {
   await page.goto('/');
 });
@@ -37,6 +39,30 @@ test('has title and headline in ZHT', async ({ page }) => {
   await expect(
     page.getByRole('heading', { name: '軟體工程師', exact: true }),
   ).toBeVisible();
+});
+
+test.describe('zh-TW browser locale', () => {
+  test.use({ locale: 'zh-TW' });
+
+  test('defaults to ZHT and persists manual switch to EN', async ({ page }) => {
+    await expect(page.getByRole('heading', { name: '張峰林' })).toBeVisible();
+
+    await page.getByTitle('select language').hover();
+    await page
+      .getByRole('listitem')
+      .locator('visible=true')
+      .getByText('English', { exact: true })
+      .click();
+
+    await expect(
+      page.getByRole('heading', { name: 'Feng-Lin Chang' }),
+    ).toBeVisible();
+
+    await page.reload();
+    await expect(
+      page.getByRole('heading', { name: 'Feng-Lin Chang' }),
+    ).toBeVisible();
+  });
 });
 
 test('LinkedIn link', async ({ page }) => {
