@@ -10,7 +10,7 @@ export const resumeContentEN: ResumeContent = {
       github: 'github.com/fenglinchang996',
     },
     summary:
-      'Software engineer with 5+ years of experience building enterprise web applications with React, Vue, and TypeScript. Experienced in developing features within modular frontend architecture, integrating external services, and solving complex production problems.',
+      'Software engineer with 5+ years of experience building enterprise web applications with React, Vue, and TypeScript. Experienced in developing features within modular frontend architecture, integrating external services, and solving complex production problems, while leveraging AI coding tools in daily workflows to balance delivery speed with code quality.',
   },
   skills: [
     {
@@ -20,8 +20,8 @@ export const resumeContentEN: ResumeContent = {
     {
       title: 'Frontend',
       skillList: [
-        'Vue (Vue 3, Pinia)',
-        'React (Redux)',
+        'Vue',
+        'React',
         'Micro-Frontends',
         'Jest',
         'Tailwind CSS / UnoCSS',
@@ -48,11 +48,11 @@ export const resumeContentEN: ResumeContent = {
           items: [
             {
               title:
-                'Co-developed and maintained the ASUS xHIS healthcare platform, implementing 50+ micro-frontend widgets within the modular architecture and shared state-management framework.',
+                "Co-developed and maintained the ASUS xHIS healthcare platform, implementing 50+ micro-frontend widgets using the team's in-house state-management framework and modular architecture.",
             },
             {
               title:
-                'Independently developed and deployed critical healthcare features, reducing cross-module dependencies and enabling faster, more flexible releases at the widget level.',
+                'Developed and deployed critical healthcare features, reducing cross-module dependencies and leveraging the micro-frontend architecture for faster, more flexible widget-level releases.',
             },
           ],
         },
@@ -80,6 +80,15 @@ export const resumeContentEN: ResumeContent = {
             {
               title:
                 'Implemented adapters within the API abstraction layer to integrate services from different sources, such as the NHI and third-party HIS vendors, behind a common interface.',
+            },
+          ],
+        },
+        {
+          title: 'AI-Assisted Development & Workflow',
+          items: [
+            {
+              title:
+                "Leveraged AI coding agents within the team's automated workflow (task analysis, debugging, and PR review), while maintaining shared development guidelines and custom skills.",
             },
           ],
         },
@@ -198,7 +207,7 @@ export const resumeContentZHT: ResumeContent = {
       github: 'github.com/fenglinchang996',
     },
     summary:
-      '擁有 5 年以上開發經驗的軟體工程師，使用 React、Vue 與 TypeScript 等前端技術進行網頁應用程式開發。熟悉模組化前端開發，整合外部服務以及解決複雜的工程問題。',
+      '擁有 5 年以上開發經驗的軟體工程師，使用 React、Vue 與 TypeScript 等前端技術進行網頁應用程式開發。擅長模組化前端開發、整合外部服務與解決複雜的工程問題，並熟悉運用 AI 工具進行協作與程式碼審查，在交付效率與品質之間取得平衡。',
   },
   skills: [
     {
@@ -208,8 +217,8 @@ export const resumeContentZHT: ResumeContent = {
     {
       title: '前端',
       skillList: [
-        'Vue (Vue 3, Pinia)',
-        'React (Redux)',
+        'Vue',
+        'React',
         'Micro-Frontends',
         'Jest',
         'Tailwind CSS / UnoCSS',
@@ -236,11 +245,11 @@ export const resumeContentZHT: ResumeContent = {
           items: [
             {
               title:
-                '共同開發與維護 ASUS xHIS 智慧醫療平台，使用內部狀態管理框架與模組架構實作 50 個以上微前端元件。',
+                '共同開發與維護 ASUS xHIS 智慧醫療平台，使用團隊自研狀態管理框架與模組架構實作 50 個以上微前端元件。',
             },
             {
               title:
-                '開發並部署醫療資訊核心功能，降低跨模組相依性，實現更快速、更具彈性的元件層級版本發布。',
+                '開發並部署醫療資訊核心功能，降低跨模組相依性，藉由微前端架構實現更快速、更具彈性的元件層級版本發布。',
             },
           ],
         },
@@ -268,6 +277,15 @@ export const resumeContentZHT: ResumeContent = {
             {
               title:
                 '針對不同來源的 API 服務，例如健保署與第三方 HIS 廠商，在既有的 API 抽象層上實作轉接器，將不同 API 封裝為統一介面。',
+            },
+          ],
+        },
+        {
+          title: 'AI 輔助開發與團隊工作流',
+          items: [
+            {
+              title:
+                '運用 AI Coding Agent，在團隊建構的自動化流程（任務分析、除錯與 PR 審查）下進行開發，並維護共用的開發規範文件與 Skills。',
             },
           ],
         },

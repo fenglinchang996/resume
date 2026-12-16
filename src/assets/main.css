@@ -1,6 +1,6 @@
 @media print {
   body {
-    zoom: 62.5%;
+    zoom: 58%;
   }
   @page {
     size: A4;
