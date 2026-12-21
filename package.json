@@ -8,6 +8,7 @@
     "dev": "vite",
     "build": "run-p type-check \"build-only {@}\" --",
     "preview": "vite preview",
+    "pdf": "node scripts/generate-pdf.mjs",
     "test:unit": "vitest --coverage",
     "test:unit:all": "vitest run --coverage",
     "test:e2e": "playwright test",
