@@ -1,6 +1,7 @@
 <script setup lang="ts">
-import { ref, watch } from 'vue';
+import { computed, ref, watch } from 'vue';
 import { Lang, LANGUAGE_OPTIONS } from '@/constant/language';
+import { RESUME_PDF_BY_LANG } from '@/constant/pdf';
 import { useLanguageStore } from '@/stores/language';
 import { storeToRefs } from 'pinia';
 import { disablePageScroll, enablePageScroll } from '@/utils/pageScrollUtils';
@@ -21,6 +22,7 @@ watch(isMenubarShown, (isMenubarShown) => {
 const languageStore = useLanguageStore();
 const { language } = storeToRefs(languageStore);
 const { switchLanguage } = languageStore;
+const pdf = computed(() => RESUME_PDF_BY_LANG[language.value.value]);
 
 function handleLanguageSelect(lang: Lang) {
   switchLanguage(lang);
@@ -101,7 +103,24 @@ const print = () => window.print();
           </ul>
         </MenubarItem>
         <MenubarItem>
+          <a
+            :href="pdf.path"
+            :download="pdf.downloadName"
+            class="w-full flex items-center justify-between text-gray-600 dark:text-gray-400"
+          >
+            <span class="text-sm">
+              {{
+                language.value === LANGUAGE_OPTIONS.ZHT.value
+                  ? '下載 PDF'
+                  : 'Download PDF'
+              }}
+            </span>
+            <i class="fa-solid fa-file-pdf"></i>
+          </a>
+        </MenubarItem>
+        <MenubarItem>
           <button
+            type="button"
             class="w-full flex items-center justify-between text-gray-600 dark:text-gray-400"
             @click="print"
           >
