@@ -43,6 +43,12 @@ jobs:
         run: pnpm test:unit:all
       - name: Build Pages
         run: pnpm build
+      - name: Install Playwright Chromium
+        run: pnpm exec playwright install --with-deps chromium
+      - name: Install CJK fonts
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends fonts-noto-cjk && fc-cache -f
+      - name: Generate PDFs
+        run: pnpm pdf
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
         with:
