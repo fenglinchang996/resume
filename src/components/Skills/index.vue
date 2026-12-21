@@ -14,9 +14,7 @@ const skills = computed(() => content.value.skills);
 <template>
   <CategoryBlock>
     <CategoryTitle title="Skills" />
-    <div
-      class="space-y-3 md:space-y-0 md:grid md:grid-cols-3 md:gap-3 lg:flex lg:flex-col"
-    >
+    <div class="space-y-3">
       <div v-for="{ title, skillList } of skills" :key="title">
         <SkillSection :title="title" :skill-list="skillList" />
       </div>

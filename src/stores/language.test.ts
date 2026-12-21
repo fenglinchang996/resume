@@ -14,6 +14,7 @@ describe('Language Store', () => {
 
   beforeEach(() => {
     setActivePinia(createPinia());
+    document.documentElement.lang = '';
   });
 
   afterEach(() => {
@@ -25,6 +26,7 @@ describe('Language Store', () => {
 
     expect(resolveInitialLanguageSpy).toHaveBeenCalledOnce();
     expect(store.language).toEqual(LANGUAGE_OPTIONS[DEFAULT_LANGUAGE]);
+    expect(document.documentElement.lang).toBe('en');
   });
 
   test('initial language ZHT when resolver returns ZHT', () => {
@@ -32,6 +34,7 @@ describe('Language Store', () => {
     const store = useLanguageStore();
 
     expect(store.language).toEqual(LANGUAGE_OPTIONS.ZHT);
+    expect(document.documentElement.lang).toBe('zh-Hant');
   });
 
   test('switch language', () => {
@@ -41,5 +44,12 @@ describe('Language Store', () => {
 
     expect(setUserLanguageSpy).toHaveBeenCalledWith(Lang.ZHT);
     expect(store.language).toEqual(LANGUAGE_OPTIONS.ZHT);
+    expect(document.documentElement.lang).toBe('zh-Hant');
+
+    store.switchLanguage(Lang.EN);
+
+    expect(setUserLanguageSpy).toHaveBeenCalledWith(Lang.EN);
+    expect(store.language).toEqual(LANGUAGE_OPTIONS.EN);
+    expect(document.documentElement.lang).toBe('en');
   });
 });

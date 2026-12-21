@@ -13,7 +13,9 @@ useInitializeThemeAppearance();
 </script>
 
 <template>
-  <main class="relative px-6 py-4 mx-auto max-w-screen-lg md:pt-8">
+  <main
+    class="relative px-6 py-4 mx-auto max-w-screen-lg md:pt-8 print:max-w-none"
+  >
     <div class="absolute right-6 top-5 md:top-8 print:hidden">
       <div class="md:hidden"><Menubar /></div>
       <div class="hidden md:block"><Toolbar /></div>

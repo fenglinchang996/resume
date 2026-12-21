@@ -9,8 +9,11 @@ import {
 
 export const useLanguageStore = defineStore('language', () => {
   const language = ref<Language>(LANGUAGE_OPTIONS[resolveInitialLanguage()]);
+  document.documentElement.lang = language.value.htmlLang;
+
   function switchLanguage(lang: Lang) {
     language.value = LANGUAGE_OPTIONS[lang];
+    document.documentElement.lang = language.value.htmlLang;
     setUserLanguage(lang);
   }
 
