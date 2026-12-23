@@ -3,10 +3,10 @@ import { VueWrapper, mount } from '@vue/test-utils';
 import { createTestingPinia } from '@pinia/testing';
 import Projects from './index.vue';
 
-describe('Experience component', () => {
+describe('Projects component', () => {
   let wrapper: VueWrapper;
 
-  test.skip('renders the component', () => {
+  test('renders the component', () => {
     wrapper = mount(Projects, {
       global: {
         plugins: [createTestingPinia()],
