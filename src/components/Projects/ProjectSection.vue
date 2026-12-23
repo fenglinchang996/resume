@@ -75,7 +75,7 @@ const endDateString = computed(() =>
         </li>
       </ul>
       <p v-else-if="typeof detailedDescription === 'string'">
-        {detailedDescription}
+        {{ detailedDescription }}
       </p>
     </div>
     <div v-if="skills && skills.length > 0" class="pt-1 flex flex-wrap gap-2">

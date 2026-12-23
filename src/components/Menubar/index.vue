@@ -133,7 +133,7 @@ const print = () => window.print();
           </button>
         </MenubarItem>
         <MenubarItem>
-          <button
+          <div
             class="w-full flex items-center justify-between text-gray-600 dark:text-gray-400"
           >
             <span class="text-sm">
@@ -144,7 +144,7 @@ const print = () => window.print();
               }}
             </span>
             <ThemeAppearanceSwitch />
-          </button>
+          </div>
         </MenubarItem>
       </ul>
     </div>
