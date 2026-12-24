@@ -10,7 +10,7 @@ export const resumeContentEN: ResumeContent = {
       github: 'github.com/fenglinchang996',
     },
     summary:
-      'Software engineer with 5+ years of experience building enterprise web applications with React, Vue, and TypeScript. Experienced in developing features within modular frontend architecture, integrating external services, and solving complex production problems, while leveraging AI coding tools in daily workflows to balance delivery speed with code quality.',
+      'Software engineer with 5+ years of experience building complex systems across domains such as healthcare and e-commerce. Skilled in modular frontend development, external service integration, and production troubleshooting, using AI coding tools for collaboration and code review to balance delivery speed with code quality.',
   },
   skills: [
     {
@@ -52,7 +52,7 @@ export const resumeContentEN: ResumeContent = {
             },
             {
               title:
-                'Developed and deployed critical healthcare features, reducing cross-module dependencies and leveraging the micro-frontend architecture for faster, more flexible widget-level releases.',
+                'Developed and deployed core healthcare features, reducing cross-module dependencies and leveraging the micro-frontend architecture for faster, more flexible widget-level releases.',
             },
           ],
         },
@@ -70,7 +70,7 @@ export const resumeContentEN: ResumeContent = {
           items: [
             {
               title:
-                'Integrated frontend logging with Azure Application Insights for SLA monitoring and feature tracking, reducing production issue diagnosis time from hours to minutes.',
+                'Integrated frontend logging with Azure Application Insights for SLA monitoring and feature tracking, reducing production issue diagnosis time from hours to under an hour.',
             },
           ],
         },
@@ -79,7 +79,7 @@ export const resumeContentEN: ResumeContent = {
           items: [
             {
               title:
-                'Implemented adapters within the API abstraction layer to integrate services from different sources, such as the NHI and third-party HIS vendors, behind a common interface.',
+                "Implemented adapters within the API abstraction layer to integrate services from different sources, such as Taiwan's National Health Insurance (NHI) and third-party HIS vendors, behind a common interface.",
             },
           ],
         },
@@ -144,7 +144,7 @@ export const resumeContentEN: ResumeContent = {
       ],
     },
     {
-      title: 'Teaching Assistant',
+      title: 'Teaching Assistant (Part-time)',
       company: { name: 'WeHelp', url: 'https://wehelp.tw/academy' },
       startDate: new Date(2021, 11),
       endDate: new Date(2023, 11),
@@ -157,7 +157,7 @@ export const resumeContentEN: ResumeContent = {
     },
     {
       title: 'Trainee',
-      company: { name: 'AppWorks School', url: 'https://school.appworks.tw' },
+      company: { name: 'AppWorks School' },
       startDate: new Date(2020, 3),
       endDate: new Date(2020, 8),
       description: [
@@ -172,7 +172,7 @@ export const resumeContentEN: ResumeContent = {
     {
       title: 'EmotionSense',
       briefDescription:
-        'Text emotion classification system for snippets, articles, and dialogues, using EmbeddingGemma and MLP / Transformer architectures for training and inference.',
+        'Text emotion classification system for snippets, articles, and dialogues, using EmbeddingGemma and MLP / Transformer architectures, covering model training, backend API, web UI, and deployment.',
       startDate: new Date(2026, 9),
       endDate: new Date(2026, 11),
       projectUrl: 'emotion-sense.feng-lin.info',
@@ -207,7 +207,7 @@ export const resumeContentZHT: ResumeContent = {
       github: 'github.com/fenglinchang996',
     },
     summary:
-      '擁有 5 年以上開發經驗的軟體工程師，使用 React、Vue 與 TypeScript 等前端技術進行網頁應用程式開發。擅長模組化前端開發、整合外部服務與解決複雜的工程問題，並熟悉運用 AI 工具進行協作與程式碼審查，在交付效率與品質之間取得平衡。',
+      '擁有 5 年以上經驗的軟體工程師，曾參與醫療與電商等複雜系統的開發。擅長模組化前端開發、整合外部服務與解決線上環境問題，並熟悉運用 AI 工具進行協作與程式碼審查，在交付效率與品質之間取得平衡。',
   },
   skills: [
     {
@@ -267,7 +267,7 @@ export const resumeContentZHT: ResumeContent = {
           items: [
             {
               title:
-                '實作前端日誌，運用 Azure Application Insights 進行 SLA 監控與功能使用追蹤，並有效將線上問題除錯時間從數小時縮減至數十分鐘。',
+                '實作前端日誌，運用 Azure Application Insights 進行 SLA 監控與功能使用追蹤，並有效將線上問題定位時間從數小時縮減至數十分鐘。',
             },
           ],
         },
@@ -313,11 +313,11 @@ export const resumeContentZHT: ResumeContent = {
       endDate: new Date(2020, 3),
       description: [
         {
-          title: '協助執行國際 EPC 統包案的方法設計。',
+          title: '協助執行國際 EPC 統包案的製程設計。',
         },
         {
           title:
-            '與跨部門合作打造方法設計工具與工程資料交換平台，實現國際 EPC 專案工作流程的自動化。',
+            '跨部門合作打造製程設計工具與工程資料交換平台，實現國際 EPC 專案工作流程的自動化。',
         },
       ],
     },
@@ -339,17 +339,17 @@ export const resumeContentZHT: ResumeContent = {
       ],
     },
     {
-      title: '助教',
+      title: '助教（兼職）',
       company: { name: 'WeHelp', url: 'https://wehelp.tw/academy' },
       startDate: new Date(2021, 11),
       endDate: new Date(2023, 11),
       description: [
-        { title: '協助輔導 100 位以上學員轉職成為初階軟體工程師。' },
+        { title: '輔導 100 位以上準備轉職軟體工程師的學員。' },
       ],
     },
     {
       title: '學員',
-      company: { name: 'AppWorks School', url: 'https://school.appworks.tw' },
+      company: { name: 'AppWorks School' },
       startDate: new Date(2020, 3),
       endDate: new Date(2020, 8),
       description: [
@@ -364,7 +364,7 @@ export const resumeContentZHT: ResumeContent = {
     {
       title: 'EmotionSense',
       briefDescription:
-        '涵蓋短句、文章與對話的文本情緒分類系統，使用 EmbeddingGemma 與 MLP / Transformer 架構進行訓練與推論。',
+        '涵蓋短句、文章與對話的文本情緒分類系統，使用 EmbeddingGemma 與 MLP / Transformer 架構，完成模型訓練、後端 API、網頁介面與部署。',
       startDate: new Date(2026, 9),
       endDate: new Date(2026, 11),
       projectUrl: 'emotion-sense.feng-lin.info',

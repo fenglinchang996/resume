@@ -29,7 +29,7 @@ export type Experience = {
   title: string;
   company: {
     name: string;
-    url: string;
+    url?: string;
   };
   startDate: Date;
   endDate?: Date;
