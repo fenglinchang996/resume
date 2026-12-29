@@ -5,14 +5,14 @@
 
 @media print {
   html {
-    font-size: 10.5px;
+    font-size: 11px;
     color-scheme: light;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
 
   html:lang(zh-Hant) {
-    font-size: 11px;
+    font-size: 12px;
   }
 
   body {

@@ -52,12 +52,12 @@ export const resumeContentEN: ResumeContent = {
             },
             {
               title:
-                "Built 50+ widgets on the team's in-house micro-frontend architecture, reducing cross-module dependencies and enabling independent releases for faster feature delivery.",
+                'Built 50+ widgets on a micro-frontend architecture, reducing cross-module dependencies and enabling independent releases for faster feature delivery.',
             },
           ],
         },
         {
-          title: 'Multi-Tenant Customization',
+          title: 'Multi-Hospital Customization',
           items: [
             {
               title:
@@ -70,7 +70,7 @@ export const resumeContentEN: ResumeContent = {
           items: [
             {
               title:
-                'Added frontend logging and used Azure App Insights to query and analyze logs, taking primary responsibility for diagnosing production issues.',
+                'Added frontend logging, used Azure App Insights to query and analyze logs, and was responsible for diagnosing production issues.',
             },
           ],
         },
@@ -79,11 +79,12 @@ export const resumeContentEN: ResumeContent = {
           items: [
             {
               title:
-                "Leveraged AI coding agents within the team's automated workflow (task analysis, debugging, and PR review), while maintaining shared development guidelines and custom skills.",
+                "Leveraged AI coding agents within the team's automated workflow (task analysis, debugging, and PR review), verifying the results and maintaining shared development guidelines and custom agent skills.",
             },
           ],
         },
       ],
+      skills: ['Vue', 'TypeScript', 'Micro-Frontends', 'Jest', 'UnoCSS'],
     },
     {
       title: 'Frontend Engineer',
@@ -97,9 +98,10 @@ export const resumeContentEN: ResumeContent = {
         },
         {
           title:
-            'Developed configuration options for the CMS, enabling retail clients to customize advertising layouts and product pages themselves.',
+            'Developed configuration options for the CMS, enabling retail clients to customize advertising and product page layouts themselves.',
         },
       ],
+      skills: ['React', 'TypeScript', 'Redux'],
     },
     {
       title: 'R&D Engineer',
@@ -113,7 +115,7 @@ export const resumeContentEN: ResumeContent = {
         },
         {
           title:
-            'Co-developed internal process design tools and engineering data exchange platforms to automate engineering workflows.',
+            'Collaborated across departments to develop in-house process design tools and engineering data exchange platforms, helping automate engineering workflows.',
         },
       ],
     },
@@ -163,24 +165,32 @@ export const resumeContentEN: ResumeContent = {
     {
       title: 'EmotionSense',
       briefDescription:
-        'Text emotion classification system for snippets, articles, and dialogues, using EmbeddingGemma and MLP / Transformer architectures, covering model training, backend API, web UI, and deployment.',
+        'Side project: a text emotion classification system for snippets, articles, and dialogues, using EmbeddingGemma and MLP / Transformer architectures, covering model training, backend API, web UI, and deployment.',
       startDate: new Date(2026, 9),
       endDate: new Date(2026, 11),
       projectUrl: 'emotion-sense.feng-lin.info',
       repoUrl: 'github.com/fenglinchang996/EmotionSense',
+      skills: [
+        'PyTorch',
+        'FastAPI',
+        'React',
+        'TypeScript',
+        'Docker',
+        'GCP Cloud Run',
+      ],
     },
   ],
   education: [
     {
       school: 'National Taiwan University',
-      degree: 'Master of Science - MS',
+      degree: 'Master of Science (M.S.)',
       fieldOfStudy: 'Chemical Engineering',
       startDate: new Date(2014, 8),
       endDate: new Date(2016, 7),
     },
     {
       school: 'National Taiwan University',
-      degree: 'Bachelor of Science - BS',
+      degree: 'Bachelor of Science (B.S.)',
       fieldOfStudy: 'Chemical Engineering',
       startDate: new Date(2008, 8),
       endDate: new Date(2013, 7),
@@ -232,7 +242,7 @@ export const resumeContentZHT: ResumeContent = {
       endDate: new Date(2026, 7),
       description: [
         {
-          title: '醫療系統開發與微前端架構（Micro-Frontends）',
+          title: '醫療系統與微前端（Micro-Frontends）開發',
           items: [
             {
               title:
@@ -240,12 +250,12 @@ export const resumeContentZHT: ResumeContent = {
             },
             {
               title:
-                '在團隊自研的微前端架構上實作 50 個以上功能元件，降低跨模組相依性，讓各元件能獨立發布，加快功能交付。',
+                '運用微前端架構實作 50 個以上功能元件，降低跨模組相依性，讓各元件能獨立發布，加快功能交付。',
             },
           ],
         },
         {
-          title: '多租戶（Multi-Tenant）客製化',
+          title: '多醫院客製化',
           items: [
             {
               title:
@@ -258,7 +268,7 @@ export const resumeContentZHT: ResumeContent = {
           items: [
             {
               title:
-                '在前端加入日誌，並運用 Azure App Insights 查詢分析，負責線上問題的排查與定位。',
+                '在前端加入日誌，並運用 Azure App Insights 查詢與分析日誌，負責線上問題的排查與定位。',
             },
           ],
         },
@@ -267,11 +277,12 @@ export const resumeContentZHT: ResumeContent = {
           items: [
             {
               title:
-                '運用 AI Coding Agent，在團隊建構的自動化流程（任務分析、除錯與 PR 審查）下進行開發，並維護共用的開發規範文件與 Skills。',
+                '運用 AI Coding Agent，在團隊建構的自動化流程（任務分析、除錯與 PR 審查）下進行開發，並負責驗證結果，同時維護共用的開發規範文件與 Agent Skills。',
             },
           ],
         },
       ],
+      skills: ['Vue', 'TypeScript', 'Micro-Frontends', 'Jest', 'UnoCSS'],
     },
     {
       title: '前端工程師',
@@ -284,9 +295,10 @@ export const resumeContentZHT: ResumeContent = {
         },
         {
           title:
-            '開發 CMS 的版面設定選項，讓零售客戶能自行配置廣告版面與商品頁等內容。',
+            '開發 CMS 的版面設定選項，讓零售客戶能自行配置廣告與商品頁版面。',
         },
       ],
+      skills: ['React', 'TypeScript', 'Redux'],
     },
     {
       title: '研發工程師',
@@ -346,11 +358,19 @@ export const resumeContentZHT: ResumeContent = {
     {
       title: 'EmotionSense',
       briefDescription:
-        '涵蓋短句、文章與對話的文字情緒分類系統，使用 EmbeddingGemma 與 MLP / Transformer 架構，完成模型訓練、後端 API、網頁介面與部署。',
+        '個人專案，涵蓋短句、文章與對話的文字情緒分類系統，使用 EmbeddingGemma 與 MLP / Transformer 架構，完成模型訓練、後端 API、網頁介面與部署。',
       startDate: new Date(2026, 9),
       endDate: new Date(2026, 11),
       projectUrl: 'emotion-sense.feng-lin.info',
       repoUrl: 'github.com/fenglinchang996/EmotionSense',
+      skills: [
+        'PyTorch',
+        'FastAPI',
+        'React',
+        'TypeScript',
+        'Docker',
+        'GCP Cloud Run',
+      ],
     },
   ],
   education: [

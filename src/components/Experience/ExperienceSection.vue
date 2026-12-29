@@ -78,7 +78,7 @@ const endDateString = computed(() =>
       <span
         v-for="skill of skills"
         :key="skill"
-        class="text-sm whitespace-nowrap text-gray-600 dark:text-gray-400 border-2 rounded-lg border-gray-600 dark:border-gray-400 px-1"
+        class="text-sm whitespace-nowrap text-gray-600 dark:text-gray-400 border rounded-lg border-gray-300 dark:border-gray-600 px-1.5"
       >
         {{ skill }}
       </span>
