@@ -10,7 +10,7 @@ export const resumeContentEN: ResumeContent = {
       github: 'github.com/fenglinchang996',
     },
     summary:
-      'Software engineer with 5+ years of experience building complex systems across domains such as healthcare and e-commerce. Skilled in modular frontend development and production troubleshooting, using AI coding tools for collaboration and code review to balance delivery speed with code quality.',
+      'Software engineer with 5+ years of experience building complex systems across domains such as healthcare and e-commerce. Skilled in modular frontend development and client-specific customization, using AI coding tools for collaboration and code review to balance delivery speed with code quality.',
   },
   skills: [
     {
@@ -208,7 +208,7 @@ export const resumeContentZHT: ResumeContent = {
       github: 'github.com/fenglinchang996',
     },
     summary:
-      '擁有 5 年以上軟體開發經驗的工程師，曾參與建置醫療與電商等領域的複雜系統。擅長模組化前端開發與線上問題排查，並熟悉運用 AI 工具進行協作與程式碼審查，在交付效率與品質之間取得平衡。',
+      '擁有 5 年以上軟體開發經驗的工程師，曾參與建置醫療與電商等領域的複雜系統。擅長模組化前端開發，能因應不同客戶的客製化需求，並熟悉運用 AI 工具進行協作與程式碼審查，在交付效率與品質之間取得平衡。',
   },
   skills: [
     {
