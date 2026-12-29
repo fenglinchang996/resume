@@ -273,7 +273,7 @@ export const resumeContentZHT: ResumeContent = {
           ],
         },
         {
-          title: 'AI 輔助開發與團隊工作流',
+          title: 'AI 輔助開發',
           items: [
             {
               title:
@@ -337,9 +337,7 @@ export const resumeContentZHT: ResumeContent = {
       company: { name: 'WeHelp', url: 'https://wehelp.tw/academy' },
       startDate: new Date(2021, 11),
       endDate: new Date(2023, 11),
-      description: [
-        { title: '輔導 100 位以上準備轉職軟體工程師的學員。' },
-      ],
+      description: [{ title: '輔導 100 位以上準備轉職軟體工程師的學員。' }],
     },
     {
       title: '學員',
@@ -348,8 +346,7 @@ export const resumeContentZHT: ResumeContent = {
       endDate: new Date(2020, 8),
       description: [
         {
-          title:
-            '完成為期 16 週的前端工程培訓計畫，透過專案實作累積開發經驗。',
+          title: '完成為期 16 週的前端工程培訓計畫，透過專案實作累積開發經驗。',
         },
       ],
     },
