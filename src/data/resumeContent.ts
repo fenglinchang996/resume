@@ -75,7 +75,7 @@ export const resumeContentEN: ResumeContent = {
           ],
         },
         {
-          title: 'AI-Assisted Development & Workflow',
+          title: 'AI-Assisted Development',
           items: [
             {
               title:
@@ -208,7 +208,7 @@ export const resumeContentZHT: ResumeContent = {
       github: 'github.com/fenglinchang996',
     },
     summary:
-      '擁有 5 年以上軟體開發經驗的工程師，曾參與建置醫療與電商等領域的複雜系統。擅長模組化前端開發，能因應不同客戶的客製化需求，並熟悉運用 AI 工具進行協作與程式碼審查，在交付效率與品質之間取得平衡。',
+      '擁有 5 年以上軟體開發經驗的工程師，曾參與建置醫療與電商等領域的複雜系統。擅長模組化前端開發，能因應不同客戶的客製化需求，並運用 AI 工具進行協作與程式碼審查，在交付效率與品質之間取得平衡。',
   },
   skills: [
     {
