@@ -9,13 +9,15 @@
     "build": "run-p type-check \"build-only {@}\" --",
     "preview": "vite preview",
     "pdf": "node scripts/generate-pdf.mjs",
+    "verify": "run-p -l type-check lint:check test:unit:all build-only && pnpm pdf",
     "test:unit": "vitest --coverage",
     "test:unit:all": "vitest run --coverage",
     "test:e2e": "playwright test",
     "test:e2e:show-report": "playwright show-report",
     "build-only": "vite build",
     "type-check": "vue-tsc --build --force",
-    "lint": "eslint . --fix"
+    "lint": "eslint . --fix",
+    "lint:check": "eslint ."
   },
   "dependencies": {
     "@fortawesome/fontawesome-free": "^7.3.1",
